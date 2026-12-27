@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>شيء للإنتاج الفني | Shay Media Productions</title>
 <meta name="description" content="إنتاج مرئي ومسرحي في البحرين">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -32,32 +32,124 @@ h2{font-size:2rem;margin-bottom:26px}
 .links a{display:inline-block;margin:0 0 10px 10px;border:1px solid #444;border-radius:30px;padding:8px 24px;color:#fff;text-decoration:none}
 footer{color:#666;text-align:center;padding:30px}
 html[lang=ar] [data-l=en],html[lang=en] [data-l=ar]{display:none}
+
+/* dark + burnt orange */
+:root{--bg:#fff;--ink:#0c3b3c;--dim:#9fbdbd;--teal:#12a9a4;--line:#dcefee}
+body{background:var(--bg);color:var(--ink)}
+.wrap{max-width:1200px}
+nav strong{font-family:Anton,Tajawal;font-size:1.35rem;font-weight:400}
+nav strong i{font-style:normal;color:var(--teal)}
+header{display:block;min-height:0;text-align:start;position:relative;padding-top:4vh}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:30px;min-height:52vh}
+header h1{font-weight:900;font-size:clamp(2.6rem,7vw,5.6rem);line-height:1.2;color:var(--dim)}
+h1 b{color:var(--ink)}
+header p{margin:20px 0 0;max-width:470px;color:#b4ada7}
+.orb{justify-self:center;width:min(100%,400px);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--teal),#7fd6d2 62%,var(--bg));position:relative}
+.talk{position:absolute;bottom:6%;inset-inline-start:0;width:132px;height:132px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:800;border:6px solid var(--bg)}
+.mark{direction:ltr;text-align:center;font-family:Anton,sans-serif;font-size:min(14.5vw,184px);line-height:1;white-space:nowrap;padding:20px 0 26px}
+section{border-color:var(--line)}
+h2{font-size:clamp(2.4rem,6vw,4rem);font-weight:900}
+.tabs button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))}
+.box{background:none;border-radius:0;border-top:2px solid var(--teal);padding:18px 0}
+.links a:hover{background:var(--teal);border-color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.orb{width:74%;margin-bottom:10px}.talk{width:104px;height:104px}}
+.tm{display:block;fill:var(--dim);height:calc(var(--h)*clamp(2.6rem,6.4vw,5.4rem));max-width:100%}
+.tm path.on{fill:var(--ink)}
+.tm.sm{fill:var(--ink);height:calc(var(--h)*clamp(2.3rem,5vw,3.6rem))}
+/* turquoise + white */
+nav a,nav button,header p,.box p{color:#46696a}
+.tabs button{color:var(--ink);border-color:var(--line)}
+.tabs button.on{color:#fff}
+.links a{color:var(--ink);border-color:var(--teal)}
+.links a:hover{color:#fff}
+.mark{color:var(--teal)}
+.btn{background:var(--teal);color:#fff}
+.empty,footer{color:#678}
+.talk{color:#fff}
+.tm path.hi{fill:var(--teal)}
+header p,.box p{font-weight:400}
+.art{position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
+.talk{z-index:1}
+/* film strip */
+.film{height:64px;background-color:var(--ink);background-image:linear-gradient(90deg,#fff 14px,transparent 0),linear-gradient(90deg,#fff 14px,transparent 0);background-size:30px 9px;background-position:0 7px,0 48px;background-repeat:repeat-x;margin-inline:calc(50% - 50vw)}
+header{padding-bottom:30px}
+body{overflow-x:hidden}
+section:first-of-type{border-top:0}
+.edit{direction:ltr;background:var(--ink);color:#fff;border-radius:18px;padding:14px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;font-size:.9rem;padding:0 4px 10px}
+.bar i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--teal);margin-right:4px}
+.screen{aspect-ratio:16/9;max-width:760px;margin:auto;background:#062526;border-radius:10px;overflow:hidden}
+.screen iframe,.screen button{width:100%;height:100%;border:0}
+.screen button{background:center/cover;color:#fff;font-size:4rem;cursor:pointer;text-shadow:0 2px 14px #000}
+.transport{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px}
+.transport button{font:inherit;border:0;border-radius:8px;background:#ffffff1a;color:#fff;width:42px;height:34px;cursor:pointer}
+.transport #play{background:var(--teal)}
+.scroll{overflow-x:auto}
+.tl{position:relative;min-width:620px}
+.track{display:flex;border-top:1px solid #ffffff1f;min-height:74px}
+.track b{width:90px;flex:none;align-self:center;font-size:.85rem;font-weight:500;text-align:center}
+.lane{flex:1;display:flex;gap:8px;padding:8px 12px;align-items:stretch}
+.clip{width:150px;border:2px solid transparent;border-top:5px solid var(--teal);border-radius:8px;background:#222 center/cover;cursor:pointer;display:flex;align-items:flex-end;padding:0;overflow:hidden}
+.clip span{width:100%;background:#000a;color:#fff;font:500 .72rem Tajawal,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px}
+.clip.on{border-color:var(--teal)}
+.soon{flex:1;border:1px dashed #ffffff40;border-radius:8px;display:grid;place-items:center;color:#ffffff80;font-size:.85rem}
+.head{position:absolute;top:0;bottom:0;width:2px;left:102px;background:#fff;transition:left .25s;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.head{transition:none}}
+.wm{display:block;width:100%;max-width:900px;margin:auto;fill:var(--teal)}
+.logo{display:block;height:26px;fill:var(--ink)}
+/* stage + film strips */
+.edit{background:none;color:var(--ink);padding:0;border-radius:0}
+.curtain{max-width:800px;height:34px;margin:auto;background:radial-gradient(circle at 50% 0,var(--teal) 28px,transparent 29px) 0 0/50px 34px repeat-x}
+.screen{border:10px solid var(--ink);border-top:0;border-radius:0 0 18px 18px;max-width:800px}
+.transport{color:var(--ink)}
+.transport button{background:var(--line);color:var(--ink);border-radius:50%;width:42px;height:42px}
+.transport #play{color:#fff}
+.tl{min-width:0}
+.track{display:block;border:0;margin-top:22px;min-height:0}
+.track b{display:block;width:auto;text-align:start;font-size:1.15rem;font-weight:800;margin-bottom:8px;direction:rtl}
+html[lang=en] .track b{direction:ltr}
+.lane{overflow-x:auto;padding:16px 12px;background:linear-gradient(90deg,#fff 12px,transparent 0) 0 5px/26px 6px repeat-x,linear-gradient(90deg,#fff 12px,transparent 0) 0 calc(100% - 5px)/26px 6px repeat-x,var(--ink);background-attachment:local,local,scroll;border-radius:8px}
+.clip{flex:none;width:190px;aspect-ratio:16/10;border-width:3px;border-radius:4px}
+.soon{min-height:70px}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><strong><span data-l="ar">شيء للإنتاج الفني</span><span data-l="en">Shay Media Productions</span></strong>
+<nav><strong dir="ltr"><svg class="logo" viewBox="0 100 2778 900" role="img" aria-label="Shay"><path transform="translate(0 900) scale(1 -1)" d="M310 -12C471 -12 608 70 608 221C608 326 542 388 415 419L288 449C248 459 230 475 230 502C230 540 265 567 331 567C395 567 447 535 486 492L592 593C537 666 461 712 332 712C150 712 42 620 42 500C42 406 108 330 238 299L353 271C394 261 418 252 418 213C418 152 367 139 306 139C216 139 151 183 106 218L34 87C95 33 191 -12 310 -12Z"/><path transform="translate(641 900) scale(1 -1)" d="M260 0V273H489V0H678V700H489V431H260V700H71V0Z"/><path transform="translate(1390 900) scale(1 -1)" d="M206 0 247 136H489L530 0H725L493 700H249L17 0ZM366 556H371L448 285H289Z"/><path transform="translate(2021 900) scale(1 -1)" d="M473 0V269L742 700H550L385 426H380L217 700H14L284 268V0Z"/></svg></strong>
 <div><a href="#work"><span data-l="ar">الأعمال</span><span data-l="en">Work</span></a><a href="#about"><span data-l="ar">من نحن</span><span data-l="en">About</span></a><a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a><button id="lang"><span data-l="ar">English</span><span data-l="en">عربي</span></button></div></nav>
 
 <header>
-<h1><span data-l="ar">شيء للإنتاج الفني</span><span data-l="en">Shay Media Productions</span></h1>
-<p><span data-l="ar">نؤمن أن كل فكرة عظيمة تستحق مسرحاً. بيت إنتاج في قلب البحرين يجمع بين الأداء المسرحي والتصوير السينمائي الحديث.</span><span data-l="en">We believe every great idea deserves a stage. A boutique production house in the heart of Bahrain, bridging theatrical performance and modern cinematography.</span></p>
-<a class="btn" href="#work"><span data-l="ar">شاهد أعمالنا</span><span data-l="en">Our work</span></a>
-</header>
+<div class="hero">
+<div>
+<h1><span data-l="ar"><svg class="tm" style="--h:2.65" viewBox="0 0 6482 2650" role="img" aria-label="إنتاج يحوّل فكرتك إلى مشهد"><path transform="translate(2293 950) scale(1 -1)" d="M38 275C25 227 11 161 11 96C11 -52 85 -162 257 -162C405 -162 531 -80 531 112V735H471V74C471 -57 343 -92 259 -92C157 -92 68 -41 68 96C68 116 70 175 85 261Z"/><path transform="translate(3094 516) scale(1 -1)" d="M69 146 80 75C86 38 65 37 59 37C27 37 23 67 23 120H-1C-1 63 -26 27 -59 27C-76 27 -89 37 -89 78V110H-116V78C-116 37 -103 0 -62 0C-23 0 -5 32 3 64C7 43 16 10 53 10C89 10 111 41 104 86L94 152Z"/><path transform="translate(2891 950) scale(1 -1)" d="M85 -238C299 -238 372 -114 392 0H436C456 0 466 11 466 30V70H399C399 74 399 79 399 83C399 232 336 364 204 364C98 364 37 278 37 171C37 80 81 0 199 0H337C321 -79 265 -173 82 -173H35V-238ZM92 178C92 242 125 299 198 299C298 299 344 192 344 70H212C121 70 92 118 92 178Z"/><path transform="translate(3327 950) scale(1 -1)" d="M721 0C741 0 751 10 751 30V70C611 70 550 102 559 195C561 195 563 195 565 195H653V255H620C440 255 348 405 210 405C134 405 86 360 50 290L100 261C131 329 175 340 205 340C280 340 354 274 450 231C327 178 174 70 30 70C11 70 0 60 0 40V0C238 0 357 155 508 189C502 97 537 0 702 0Z"/><path transform="translate(4048 950) scale(1 -1)" d="M0 0C105 0 259 31 227 243L203 400L143 391L171 220C190 101 129 70 30 70C11 70 0 59 0 40ZM63 -222 119 -166 174 -222 235 -161 174 -100 119 -156 63 -100 3 -161Z"/><path class=on transform="translate(4598 950) scale(1 -1)" d="M238 370C261 370 306 363 379 354C219 277 52 143 52 -42C52 -204 181 -341 416 -341C517 -341 633 -316 710 -290L682 -136C630 -149 518 -171 428 -171C270 -171 173 -104 173 -10C173 146 440 275 672 332V466H629C425 466 355 525 241 525C121 525 52 459 20 352L128 289C145 320 178 370 238 370ZM417 -70 522 36 417 141 312 36Z"/><path class=on transform="translate(5296 950) scale(1 -1)" d="M244 0C276 0 293 17 293 49V189C208 189 185 198 185 264V756H45V234C45 69 145 0 244 0Z"/><path class=on transform="translate(5541 950) scale(1 -1)" d="M48 189C17 189 0 172 0 141V0C35 0 95 11 136 46L167 166C188 32 266 0 352 0C384 0 401 17 401 49V189C339 189 302 197 302 261V364H162V241C162 227 162 214 163 202C128 192 93 189 48 189ZM150 444 225 520 300 444 391 536 300 627 225 552 150 627 59 536Z"/><path class=on transform="translate(5894 950) scale(1 -1)" d="M0 0C185 0 326 104 279 354L257 468L111 440L142 268C154 200 134 189 49 189C17 189 0 172 0 140ZM179 548 284 654 179 759 74 654Z"/><path class=on transform="translate(6222 950) scale(1 -1)" d="M200 0V756H60V0ZM22 -288 233 -238 224 -172 148 -186C147 -186 146 -186 144 -187C95 -196 72 -172 72 -152C72 -131 98 -120 118 -120C143 -120 159 -138 164 -152L213 -132C208 -92 186 -49 127 -49C65 -49 25 -96 25 -157C25 -187 35 -209 54 -226C44 -231 33 -235 19 -240Z"/><path class=hi transform="translate(0 2250) scale(1 -1)" d="M140 272H20C20 132 53 0 229 0C297 0 354 20 400 53L430 163L441 134C479 34 529 0 599 0C631 0 648 17 648 49V189C587 189 569 192 550 245L428 589L291 531L413 208C368 198 303 189 250 189C144 189 140 227 140 272Z"/><path class=hi transform="translate(600 2250) scale(1 -1)" d="M49 189C17 189 0 172 0 140V0C35 0 69 3 103 8C131 -108 199 -182 322 -182C445 -182 527 -106 526 0H527C558 0 575 17 575 48V189C550 189 490 191 436 195C463 236 478 281 478 330C478 429 414 515 303 515C146 515 96 343 89 190C76 189 63 189 49 189ZM291 355C326 355 359 328 359 298C359 258 303 220 198 201C204 283 233 355 291 355ZM311 81C376 57 413 30 413 11C413 -11 368 -22 333 -22C288 -22 248 -4 224 40C255 51 284 65 311 81Z"/><path class=hi transform="translate(1127 2250) scale(1 -1)" d="M879 0C910 0 927 17 927 48V189C854 189 828 206 828 257V354H688V241C688 227 688 211 690 196C674 191 659 189 644 189C612 189 598 200 598 230V296H458V193C458 190 458 187 458 184C442 180 424 177 400 177C339 177 309 193 280 218L319 276L219 342L150 242C126 207 94 189 49 189C17 189 0 172 0 140V0C82 0 126 15 182 81C224 23 277 0 324 0C370 0 408 23 432 41L462 126C475 31 517 0 574 0C624 0 658 24 683 51L697 145C714 70 759 0 879 0ZM467 416 542 492 617 416 708 508 617 599 542 524 467 599 376 508ZM542 583 631 673 542 762 453 673Z"/><path class=hi transform="translate(2006 2250) scale(1 -1)" d="M0 0C80 0 119 43 140 78L146 88C207 32 274 0 354 0C482 0 570 85 570 227C570 378 471 462 364 462C280 462 191 409 142 295L125 255C100 196 81 189 49 189H48C17 189 0 172 0 141ZM353 297C405 297 450 269 450 227C450 188 411 170 351 170C301 170 262 182 222 204C248 271 304 297 353 297Z"/><path transform="translate(2866 2250) scale(1 -1)" d="M361 104C541 69 596 38 596 -2C596 -66 458 -155 301 -155C180 -155 68 -102 68 49C68 87 75 149 90 211L41 223C24 166 11 102 11 43C11 -115 103 -224 284 -224C451 -224 651 -132 651 -3C651 91 545 124 476 139L375 161Z"/><path transform="translate(3241 2250) scale(1 -1)" d="M75 105C163 126 210 193 210 345V735H150V288C150 192 105 161 30 161H0Z"/><path transform="translate(3571 2250) scale(1 -1)" d="M150 0V735H90V0ZM36 -265 224 -210 215 -169 179 -178C161 -182 146 -184 133 -184C81 -184 69 -154 69 -140C68 -116 97 -108 116 -108C142 -108 158 -122 173 -139L202 -120C186 -89 163 -60 124 -60C85 -60 39 -90 39 -144C39 -175 54 -196 76 -209C61 -216 47 -224 25 -236Z"/><path transform="translate(4060 2250) scale(1 -1)" d="M110 354 60 360C51 313 45 270 45 228C45 75 126 -5 339 -5C490 -5 636 35 695 62L722 120C738 29 797 0 878 0C897 0 908 10 908 30V70C834 70 778 70 778 176V735H718V174C718 160 719 146 720 134C639 104 521 65 344 65C185 65 100 97 100 248C100 276 103 313 110 354ZM439 521C397 514 329 499 329 440C329 394 369 385 413 375L427 372C451 366 474 361 474 348C474 338 459 329 389 329H321V278H389C476 278 505 320 505 360C505 401 475 413 429 424L422 426C387 435 363 438 363 447C363 457 399 468 453 477L481 482L471 527Z"/><path transform="translate(4938 2250) scale(1 -1)" d="M0 0C105 0 259 31 227 243L203 400L143 391L171 220C190 101 129 70 30 70C11 70 0 59 0 40ZM131 506 187 562 242 506 303 567 242 628 187 572 131 628 71 567Z"/><path transform="translate(5228 2250) scale(1 -1)" d="M274 0C293 0 304 10 304 30V70H299C168 70 153 142 136 227L118 316L61 301C87 193 110 83 110 26C110 -16 122 -163 -90 -163H-128V-228H-85C130 -228 162 -64 162 18C162 31 161 45 160 60C183 20 217 0 274 0Z"/><path transform="translate(5502 2250) scale(1 -1)" d="M30 70C10 70 0 60 0 40V0H96C204 0 294 27 334 51L359 113C413 53 470 1 527 0H537C557 0 567 10 567 30V70H558C464 70 439 114 379 179L86 496L582 683V748L59 551V432L269 213C295 186 322 154 349 123C264 79 199 70 96 70Z"/><path transform="translate(6031 2250) scale(1 -1)" d="M30 70C11 70 0 60 0 40V0H163C380 0 406 144 406 254C406 439 332 542 214 542C119 542 43 476 43 358C43 264 91 188 210 188C249 188 302 196 324 203L351 254C351 250 351 245 351 241C351 153 333 70 163 70ZM214 652 275 713 214 774 154 713ZM213 251C143 251 98 287 98 361C98 431 138 479 208 479C310 479 346 376 351 265C312 256 240 251 213 251Z"/></svg></span><span data-l="en"><b>Production</b> that turns your idea into a scene</span></h1>
+<p><span data-l="ar">بيت إنتاج في البحرين يجمع بين الأداء المسرحي والتصوير السينمائي الحديث.</span><span data-l="en">A production house in Bahrain, bridging theatrical performance and modern cinematography.</span></p>
+</div>
+<div class="orb"><svg class="art" viewBox="0 0 400 400" aria-hidden="true">
+<path d="M70 0 L190 0 L330 330 L40 330Z" fill="#fff" opacity=".16"/>
+<g transform="translate(108 208) rotate(-6)"><g transform="rotate(-13 0 30)"><rect width="172" height="30" rx="4" fill="#0c3b3c"/><path d="M22 0h22l-14 30H8z" fill="#fff"/><path d="M66 0h22l-14 30H52z" fill="#fff"/><path d="M110 0h22l-14 30H96z" fill="#fff"/><path d="M154 0h22l-14 30H140z" fill="#fff"/></g>
+<rect y="34" width="172" height="112" rx="10" fill="#0c3b3c"/><path d="M16 66H156M16 96H156M74 96V132" stroke="#fff" stroke-width="3" opacity=".55"/></g>
+<g transform="translate(76 64) rotate(-14 50 60)"><path d="M6 12 Q50 -6 94 12 Q98 70 74 100 Q50 124 26 100 Q2 70 6 12Z" fill="#fff"/>
+<path d="M22 42 Q32 30 42 42 M58 42 Q68 30 78 42" fill="none" stroke="#12a9a4" stroke-width="6" stroke-linecap="round"/><path d="M32 76 Q50 98 68 76 Z" fill="#12a9a4"/></g><g transform="translate(216 80) rotate(13 50 60)"><path d="M6 12 Q50 -6 94 12 Q98 70 74 100 Q50 124 26 100 Q2 70 6 12Z" fill="#0c3b3c"/>
+<path d="M22 42 Q32 46 42 42 M58 42 Q68 46 78 42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M32 88 Q50 66 68 88 Z" fill="#fff"/></g>
+</svg><a class="talk" href="https://wa.me/97337545459"><span data-l="ar">تواصل معنا</span><span data-l="en">Let's talk</span></a></div>
+</div>
+<div class="mark"><svg class="wm" viewBox="0 100 6322 900" role="img" aria-label="Shay Media"><path transform="translate(0 900) scale(1 -1)" d="M310 -12C471 -12 608 70 608 221C608 326 542 388 415 419L288 449C248 459 230 475 230 502C230 540 265 567 331 567C395 567 447 535 486 492L592 593C537 666 461 712 332 712C150 712 42 620 42 500C42 406 108 330 238 299L353 271C394 261 418 252 418 213C418 152 367 139 306 139C216 139 151 183 106 218L34 87C95 33 191 -12 310 -12Z"/><path transform="translate(641 900) scale(1 -1)" d="M260 0V273H489V0H678V700H489V431H260V700H71V0Z"/><path transform="translate(1390 900) scale(1 -1)" d="M206 0 247 136H489L530 0H725L493 700H249L17 0ZM366 556H371L448 285H289Z"/><path transform="translate(2021 900) scale(1 -1)" d="M473 0V269L742 700H550L385 426H380L217 700H14L284 268V0Z"/><path transform="translate(3027 900) scale(1 -1)" d="M251 0V460H256L348 0H541L634 460H638L639 0H818V700H527L450 243H445L369 700H71V0Z"/><path transform="translate(3916 900) scale(1 -1)" d="M574 0V151H260V279H542V425H260V549H574V700H71V0Z"/><path transform="translate(4535 900) scale(1 -1)" d="M331 0C559 0 681 101 681 310V390C681 599 559 700 331 700H71V0ZM260 547H330C432 547 484 502 484 388V312C484 198 432 153 330 153H260Z"/><path transform="translate(5249 900) scale(1 -1)" d="M260 0V700H71V0Z"/><path transform="translate(5580 900) scale(1 -1)" d="M206 0 247 136H489L530 0H725L493 700H249L17 0ZM366 556H371L448 285H289Z"/></svg></div>
+<div class="film" aria-hidden="true"></div></header>
 
 <section id="work">
-<h2><span data-l="ar">الأعمال</span><span data-l="en">Work</span></h2>
-<div class="tabs">
-<button class="on" data-c="all"><span data-l="ar">الكل</span><span data-l="en">All</span></button>
-<button data-c="ads"><span data-l="ar">إعلانات</span><span data-l="en">Ads</span></button>
-<button data-c="coverage"><span data-l="ar">تغطيات</span><span data-l="en">Coverage</span></button>
-<button data-c="sawalef"><span data-l="ar">سوالف BIBF</span><span data-l="en">BIBF Sawalef</span></button>
+<h2><span data-l="ar"><svg class="tm sm" style="--h:1.35" viewBox="0 0 3040 1350" role="img" aria-label="الأعمال"><path transform="translate(0 950) scale(1 -1)" d="M39 317C31 290 7 213 7 130C7 -2 67 -174 278 -174C406 -174 602 -111 602 217V756H462V129C462 31 374 7 298 7C205 7 136 43 136 161C136 208 147 262 155 298Z"/><path transform="translate(647 950) scale(1 -1)" d="M244 0C276 0 293 17 293 49V189C208 189 185 198 185 264V756H45V234C45 69 145 0 244 0Z"/><path transform="translate(892 950) scale(1 -1)" d="M48 189C17 189 0 172 0 141V0C35 0 91 11 129 46L152 142C178 53 252 0 345 0C392 0 432 14 458 29L497 140L508 116C546 28 604 0 663 0C694 0 711 17 711 48V189C628 189 608 215 585 269L571 302C530 399 464 450 366 450C228 450 142 348 142 216C142 210 142 204 143 199C116 191 87 189 48 189ZM363 165C293 165 252 184 252 222C252 262 297 290 352 290C426 290 455 238 467 211L480 181C444 172 404 165 363 165Z"/><path transform="translate(1555 950) scale(1 -1)" d="M49 189C17 189 0 172 0 140V0C155 0 464 31 605 84L591 231H589H590C511 219 416 208 364 208C209 208 190 272 190 294C190 324 224 359 292 359C368 359 407 315 428 285L545 347C501 463 433 529 315 529C146 529 69 395 69 287C69 248 79 216 95 189C80 189 65 189 49 189Z"/><path transform="translate(2180 950) scale(1 -1)" d="M76 0H251C351 0 566 31 566 251C566 385 486 449 237 573L52 665L0 521L197 427C410 325 456 302 456 262C456 198 338 189 251 189H76ZM25 696 236 746 227 812 151 798C150 798 149 798 147 797C98 788 75 812 75 832C75 853 101 864 121 864C146 864 162 846 167 832L216 852C211 892 189 935 130 935C68 935 28 888 28 827C28 797 38 775 57 758C47 753 36 749 22 744Z"/><path transform="translate(2479 950) scale(1 -1)" d="M-184 74 62 295C122 349 176 472 176 600V756H51V600C51 437 49 418 -22 358L-223 189Z"/><path transform="translate(2780 950) scale(1 -1)" d="M200 0V756H60V0Z"/></svg></span><span data-l="en">Work</span></h2>
+<div class="edit">
+<div class="curtain" aria-hidden="true"></div><span id="count" hidden></span>
+<div class="screen" id="screen"></div>
+<div class="transport"><button id="prev" aria-label="Previous">⏮</button><button id="play" aria-label="Play">▶</button><button id="next" aria-label="Next">⏭</button><strong id="now"></strong></div>
+<div class="scroll"><div class="tl" id="tl"></div></div>
 </div>
-<div class="grid" id="grid"></div>
 </section>
 
 <section id="about">
-<h2><span data-l="ar">من نحن</span><span data-l="en">About</span></h2>
+<h2><span data-l="ar"><svg class="tm sm" style="--h:1.35" viewBox="0 0 3258 1350" role="img" aria-label="من نحن"><path class=hi transform="translate(0 950) scale(1 -1)" d="M705 0C737 0 754 17 754 49V189H742C692 189 660 201 630 304C627 314 625 323 622 333L608 383V382L476 337C526 206 532 116 532 94C532 4 434 -28 328 -28C179 -28 136 36 136 129C136 169 144 215 155 263L39 282C19 217 7 151 7 89C7 -74 87 -209 309 -209C490 -209 611 -119 649 20C665 7 683 0 705 0ZM328 343 433 449 328 554 223 449Z"/><path class=hi transform="translate(706 950) scale(1 -1)" d="M699 0C731 0 748 17 748 49V189C656 189 604 190 592 234H671V368H628C453 368 370 510 221 510C103 510 52 422 30 352L135 291C150 315 170 345 219 345C262 345 310 321 368 296C265 239 169 189 48 189C17 189 0 172 0 141V0C238 0 310 164 472 218C466 101 522 0 691 0Z"/><path class=hi transform="translate(1406 950) scale(1 -1)" d="M0 0C185 0 326 104 279 354L257 468L111 440L142 268C154 200 134 189 49 189C17 189 0 172 0 140ZM179 548 284 654 179 759 74 654Z"/><path transform="translate(1994 950) scale(1 -1)" d="M532 286 474 268C510 146 534 8 534 -28C534 -104 424 -174 287 -174C164 -174 70 -118 70 29C70 86 84 155 92 187L44 201C30 162 11 84 11 13C11 -157 119 -244 279 -244C420 -244 589 -176 589 0C589 13 588 26 587 39C608 11 637 0 688 0C707 0 718 10 718 30V70H713C590 70 576 123 553 208ZM287 296 348 357 287 418 227 357Z"/><path transform="translate(2682 950) scale(1 -1)" d="M0 0C63 0 117 13 154 65C203 32 270 0 344 0C440 0 531 55 531 180C531 290 460 379 356 379C248 379 205 282 175 222L138 147C113 96 74 70 31 70H30C11 70 0 60 0 40ZM184 121 231 211C254 255 283 314 354 314C428 314 476 249 476 177C476 98 418 65 352 65C295 65 244 90 184 121Z"/></svg></span><span data-l="en">About</span></h2>
 <div class="cols">
 <div class="box"><h3><span data-l="ar">رؤيتنا</span><span data-l="en">Vision</span></h3><p><span data-l="ar">إعادة تعريف المشهد الفني في البحرين بإنتاج جريء ومبتكر.</span><span data-l="en">To redefine the artistic landscape in Bahrain through bold, innovative production.</span></p></div>
 <div class="box"><h3><span data-l="ar">رسالتنا</span><span data-l="en">Mission</span></h3><p><span data-l="ar">تمكين المبدعين والعلامات التجارية بتحويل الأفكار إلى أعمال سينمائية ومسرحية متقنة.</span><span data-l="en">To empower creators and brands by turning concepts into cinematic and theatrical masterpieces.</span></p></div>
@@ -65,7 +157,7 @@ html[lang=ar] [data-l=en],html[lang=en] [data-l=ar]{display:none}
 </section>
 
 <section id="contact">
-<h2><span data-l="ar">تواصل معنا</span><span data-l="en">Contact</span></h2>
+<h2><span data-l="ar"><svg class="tm sm" style="--h:1.35" viewBox="0 0 4698 1350" role="img" aria-label="تواصل معنا"><path transform="translate(0 950) scale(1 -1)" d="M227 0C246 0 257 10 257 30V70C183 70 127 70 127 176V735H67V174C67 40 132 0 227 0Z"/><path transform="translate(227 950) scale(1 -1)" d="M30 70C11 70 0 60 0 40V0C86 0 152 23 190 46L202 93C222 29 271 0 347 0C366 0 377 10 377 30V70C300 70 247 78 247 186V340H191V174C191 149 193 127 198 108C157 85 84 70 30 70ZM214 450 275 511 214 572 154 511Z"/><path transform="translate(574 950) scale(1 -1)" d="M74 292C84 296 94 301 104 305C136 212 180 141 237 92C173 80 95 70 30 70L0 52V0C72 0 149 8 198 22L298 67C367 21 430 0 538 0C564 0 568 10 568 29V70H538C473 70 418 76 370 90C451 127 504 188 504 259C504 358 402 406 290 406C216 406 134 385 55 348ZM162 308 156 324C196 335 240 344 288 344C381 344 449 311 449 254C449 203 394 150 311 114C246 150 198 211 162 308Z"/><path transform="translate(1112 950) scale(1 -1)" d="M0 0C63 0 117 13 154 65C203 32 270 0 344 0C440 0 531 55 531 180C531 290 460 379 356 379C248 379 205 282 175 222L138 147C113 96 74 70 31 70H30C11 70 0 60 0 40ZM184 121 231 211C254 255 283 314 354 314C428 314 476 249 476 177C476 98 418 65 352 65C295 65 244 90 184 121Z"/><path transform="translate(1948 950) scale(1 -1)" d="M39 317C31 290 7 213 7 130C7 -2 67 -174 278 -174C375 -174 510 -138 571 21C599 7 630 0 661 0C693 0 710 17 710 49V189C625 189 602 198 602 264V756H462V129C462 31 374 7 298 7C205 7 136 43 136 161C136 208 147 262 155 298Z"/><path transform="translate(2610 950) scale(1 -1)" d="M302 238V302H162V202C127 192 92 189 48 189C17 189 0 172 0 141V0C35 0 95 11 136 46L165 158C184 45 287 0 418 0H589C842 0 955 92 955 264C955 430 850 500 729 500C588 500 464 404 360 191C319 194 302 205 302 238ZM702 335C799 335 835 285 835 254C835 216 783 189 605 189H485C539 283 603 335 702 335Z"/><path transform="translate(3595 950) scale(1 -1)" d="M200 0V756H60V0Z"/><path transform="translate(3855 950) scale(1 -1)" d="M95 -287C351 -287 450 -145 480 0H514C546 0 563 17 563 49V189H488C468 353 377 450 249 450C129 450 30 364 30 206C30 65 109 0 195 0H350C316 -69 238 -122 81 -122H44V-287ZM140 233C140 264 183 285 225 285C275 285 330 255 357 189H234C188 189 140 200 140 233Z"/><path transform="translate(4370 950) scale(1 -1)" d="M0 0C185 0 326 104 279 354L257 468L111 440L142 268C154 200 134 189 49 189C17 189 0 172 0 140ZM104 548 179 624 254 548 345 640 254 731 179 656 104 731 13 640Z"/></svg></span><span data-l="en">Contact</span></h2>
 <div class="links">
 <a href="https://wa.me/97337545459">WhatsApp</a>
 <a href="mailto:shaymedia.production@gmail.com">Email</a>
@@ -78,24 +170,37 @@ html[lang=ar] [data-l=en],html[lang=en] [data-l=ar]{display:none}
 
 <script src="videos.js"></script>
 <script>
-const root=document.documentElement, grid=document.getElementById('grid');
+const root=document.documentElement;
 document.getElementById('y').textContent=new Date().getFullYear();
 document.getElementById('lang').onclick=()=>{const en=root.lang==='ar';root.lang=en?'en':'ar';root.dir=en?'ltr':'rtl'};
-function show(c){
-  grid.replaceChildren();
-  const list=(window.VIDEOS||[]).filter(v=>c==='all'||v.cat===c);
-  if(!list.length){grid.innerHTML='<p class="empty"><span data-l="ar">الأعمال تُضاف قريباً</span><span data-l="en">Coming soon</span></p>';return}
+const V=window.VIDEOS||[], $=id=>document.getElementById(id);
+const T=[['ads','إعلانات','Ads'],['coverage','تغطيات','Coverage'],['sawalef','سوالف','Sawalef'],['bts','كواليس','BTS']];
+const two=(a,e)=>`<span data-l="ar">${a}</span><span data-l="en">${e}</span>`;
+const order=[];
+for(const [c,a,e] of T){
+  const row=document.createElement('div');row.className='track';row.innerHTML=`<b>${two(a,e)}</b><div class="lane"></div>`;
+  const lane=row.lastChild, list=V.filter(v=>v.cat===c);
+  if(!list.length) lane.innerHTML=`<span class="soon">${two('قريباً','Coming soon')}</span>`;
   for(const v of list){
-    const d=document.createElement('div');d.className='card';
-    const b=document.createElement('button');b.textContent='▶';b.setAttribute('aria-label',v.title);
-    b.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
-    b.onclick=()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`;f.allow='autoplay;fullscreen;encrypted-media';f.allowFullscreen=true;f.title=v.title;b.replaceWith(f)};
-    const t=document.createElement('span');t.textContent=v.title;
-    d.append(b,t);grid.append(d);
+    const k=document.createElement('button');k.className='clip';k.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
+    const n=document.createElement('span');n.textContent=v.title;k.append(n);
+    const i=order.push({v,k})-1;k.onclick=()=>pick(i,true);lane.append(k);
   }
+  $('tl').append(row);
 }
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelector('.tabs .on').classList.remove('on');b.classList.add('on');show(b.dataset.c)});
-show('all');
+let cur=0;
+function pick(i,play){
+  if(!order.length)return;
+  cur=(i+order.length)%order.length;const {v,k}=order[cur];
+  document.querySelectorAll('.clip').forEach(c=>c.classList.toggle('on',c===k));
+  $('now').textContent=v.title;
+  const sc=$('screen');sc.replaceChildren();
+  if(play){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`;f.allow='autoplay;fullscreen;encrypted-media';f.allowFullscreen=true;f.title=v.title;sc.append(f)}
+  else{const b=document.createElement('button');b.setAttribute('aria-label',v.title);b.textContent='▶';b.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;b.onclick=()=>pick(cur,true);sc.append(b)}
+}
+$('prev').onclick=()=>pick(cur-1,true);$('next').onclick=()=>pick(cur+1,true);$('play').onclick=()=>pick(cur,true);
+$('count').textContent=order.length+' videos';
+pick(0,false);
 </script>
 </body>
 </html>
