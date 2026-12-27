@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شيء للإنتاج الفني | Shay Media Productions</title>
+<meta name="description" content="إنتاج مرئي ومسرحي في البحرين">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#121212;color:#f2f2f2;font-family:Tajawal,sans-serif;line-height:1.8}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:14px;flex-wrap:wrap}
+nav a,nav button{display:inline-block;color:#aaa;text-decoration:none;margin-inline-start:20px;background:none;border:0;font:inherit;cursor:pointer}
+header{min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+h1{font-size:clamp(2.3rem,7vw,4.6rem);font-weight:800;line-height:1.25}
+header p{max-width:640px;color:#aaa;margin:18px 0 32px;font-size:1.1rem}
+.btn{display:inline-block;background:#fff;color:#121212;padding:12px 34px;border-radius:40px;text-decoration:none;font-weight:800}
+section{padding:70px 0;border-top:1px solid #262626}
+h2{font-size:2rem;margin-bottom:26px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:inherit;background:none;color:#ccc;border:1px solid #444;border-radius:30px;padding:6px 22px;cursor:pointer}
+.tabs button.on{background:#fff;color:#121212}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card button{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#222 center/cover;cursor:pointer;color:#fff;font-size:2.4rem}
+.card iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+.card span{display:block;margin-top:8px}
+.empty{color:#777}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.box{background:#1b1b1b;border-radius:12px;padding:24px}
+.box p{color:#aaa}
+.links a{display:inline-block;margin:0 0 10px 10px;border:1px solid #444;border-radius:30px;padding:8px 24px;color:#fff;text-decoration:none}
+footer{color:#666;text-align:center;padding:30px}
+html[lang=ar] [data-l=en],html[lang=en] [data-l=ar]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><strong><span data-l="ar">شيء للإنتاج الفني</span><span data-l="en">Shay Media Productions</span></strong>
+<div><a href="#work"><span data-l="ar">الأعمال</span><span data-l="en">Work</span></a><a href="#about"><span data-l="ar">من نحن</span><span data-l="en">About</span></a><a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a><button id="lang"><span data-l="ar">English</span><span data-l="en">عربي</span></button></div></nav>
+
+<header>
+<h1><span data-l="ar">شيء للإنتاج الفني</span><span data-l="en">Shay Media Productions</span></h1>
+<p><span data-l="ar">نؤمن أن كل فكرة عظيمة تستحق مسرحاً. بيت إنتاج في قلب البحرين يجمع بين الأداء المسرحي والتصوير السينمائي الحديث.</span><span data-l="en">We believe every great idea deserves a stage. A boutique production house in the heart of Bahrain, bridging theatrical performance and modern cinematography.</span></p>
+<a class="btn" href="#work"><span data-l="ar">شاهد أعمالنا</span><span data-l="en">Our work</span></a>
+</header>
+
+<section id="work">
+<h2><span data-l="ar">الأعمال</span><span data-l="en">Work</span></h2>
+<div class="tabs">
+<button class="on" data-c="all"><span data-l="ar">الكل</span><span data-l="en">All</span></button>
+<button data-c="ads"><span data-l="ar">إعلانات</span><span data-l="en">Ads</span></button>
+<button data-c="coverage"><span data-l="ar">تغطيات</span><span data-l="en">Coverage</span></button>
+<button data-c="sawalef"><span data-l="ar">سوالف BIBF</span><span data-l="en">BIBF Sawalef</span></button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="about">
+<h2><span data-l="ar">من نحن</span><span data-l="en">About</span></h2>
+<div class="cols">
+<div class="box"><h3><span data-l="ar">رؤيتنا</span><span data-l="en">Vision</span></h3><p><span data-l="ar">إعادة تعريف المشهد الفني في البحرين بإنتاج جريء ومبتكر.</span><span data-l="en">To redefine the artistic landscape in Bahrain through bold, innovative production.</span></p></div>
+<div class="box"><h3><span data-l="ar">رسالتنا</span><span data-l="en">Mission</span></h3><p><span data-l="ar">تمكين المبدعين والعلامات التجارية بتحويل الأفكار إلى أعمال سينمائية ومسرحية متقنة.</span><span data-l="en">To empower creators and brands by turning concepts into cinematic and theatrical masterpieces.</span></p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2><span data-l="ar">تواصل معنا</span><span data-l="en">Contact</span></h2>
+<div class="links">
+<a href="https://wa.me/97337545459">WhatsApp</a>
+<a href="mailto:shaymedia.production@gmail.com">Email</a>
+<a href="https://www.instagram.com/shay_production">Instagram</a>
+<a href="https://youtube.com/@shaymediaproductions">YouTube</a>
+</div>
+</section>
+</div>
+<footer dir="ltr">© <span id="y"></span> Shay Media Productions · Bahrain</footer>
+
+<script src="videos.js"></script>
+<script>
+const root=document.documentElement, grid=document.getElementById('grid');
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('lang').onclick=()=>{const en=root.lang==='ar';root.lang=en?'en':'ar';root.dir=en?'ltr':'rtl'};
+function show(c){
+  grid.replaceChildren();
+  const list=(window.VIDEOS||[]).filter(v=>c==='all'||v.cat===c);
+  if(!list.length){grid.innerHTML='<p class="empty"><span data-l="ar">الأعمال تُضاف قريباً</span><span data-l="en">Coming soon</span></p>';return}
+  for(const v of list){
+    const d=document.createElement('div');d.className='card';
+    const b=document.createElement('button');b.textContent='▶';b.setAttribute('aria-label',v.title);
+    b.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
+    b.onclick=()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`;f.allow='autoplay;fullscreen;encrypted-media';f.allowFullscreen=true;f.title=v.title;b.replaceWith(f)};
+    const t=document.createElement('span');t.textContent=v.title;
+    d.append(b,t);grid.append(d);
+  }
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelector('.tabs .on').classList.remove('on');b.classList.add('on');show(b.dataset.c)});
+show('all');
+</script>
+</body>
+</html>
